@@ -1,0 +1,1 @@
+namespace CodexHalo { internal static class OfflinePolicy { public static System.Net.HttpWebRequest NoNetwork() { throw new System.InvalidOperationException("Offline build"); } } }
